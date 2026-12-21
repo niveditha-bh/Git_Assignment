@@ -1,1 +1,1 @@
-print("hello world 2")
+prin("hello world 2")
